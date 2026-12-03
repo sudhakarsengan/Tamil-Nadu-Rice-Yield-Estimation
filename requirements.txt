@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+shap
+statsmodels
+matplotlib
+requests
+joblib
+openpyxl
+geopandas
+shapely
+notebook
